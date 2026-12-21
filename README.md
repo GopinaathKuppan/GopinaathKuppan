@@ -29,7 +29,7 @@ I build tools that scratch my own itch—focusing on speed, clean UX, and practi
 
 | Project | Overview | Status |
 | :--- | :--- | :--- |
-| **Project #01** *(Stealth)* | Flagship open-source release—built for speed, clean UX, and solving real everyday friction. | ![Upcoming](https://img.shields.io/badge/Upcoming-Dropping%20Soon-f59e0b?style=flat-square&labelColor=111827) |
+| **Nexus** *(Stealth)* | A sleek, open-source unified game launcher to organize and launch all your games from Steam, Epic Games, and more in one place. | ![Upcoming](https://img.shields.io/badge/Upcoming-Dropping%20Soon-f59e0b?style=flat-square&labelColor=111827) |
 | **Lab Experiments** | Lightweight utilities and creative tools currently being prototyped and refined. | ![In Progress](https://img.shields.io/badge/In%20Progress-Brewing-6366f1?style=flat-square&labelColor=111827) |
 
 <!-- When your first repo is public, replace **Project #01** with: **[Project Name](https://github.com/GopinaathKuppan/your-repo-name)** -->

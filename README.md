@@ -1,6 +1,6 @@
 <div align="center">
 
-# `// [YOUR_ALIAS]`
+# `// Gopinaath Kuppan`
 
 ### Indie Builder · Vibe Coder · Open-Source Creator
 
